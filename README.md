@@ -1,1 +1,1 @@
-# Multi-omics-Similarity-Network
+# multi-omics-similarity-network, research
